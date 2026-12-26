@@ -1,5 +1,11 @@
 # Kidney Disease Classification — End-to-End Deep Learning & MLOps Pipeline
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-VGG16-FF6F00?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![DVC](https://img.shields.io/badge/MLOps-DVC%20%2B%20MLflow-945DD6)](https://dvc.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
+
 Production-structured **Kidney CT Scan Classification** system built with **TensorFlow (VGG16 transfer learning)**, **DVC** reproducible 5-stage pipelines, **MLflow** experiment tracking, **FastAPI**, **Streamlit**, and **Docker**.
 
 ## Overview
